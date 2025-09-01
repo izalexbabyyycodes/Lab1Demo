@@ -24,12 +24,6 @@ public class MainActivity extends AppCompatActivity {
         });
 
 
-        TextView leftText = findViewById(R.id.LeftText);
-        leftText.setText("New Exciting Text!");
-
-        Button TopButton = findViewById(R.id.TopButton);
-        TopButton.setText("Press me");
-
 
 
 
